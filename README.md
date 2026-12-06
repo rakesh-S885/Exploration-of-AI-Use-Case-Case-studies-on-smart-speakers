@@ -15,6 +15,7 @@ AI Processing: The system retrieves information or performs the requested action
 Response Generation: The system generates an appropriate response.
 Text-to-Speech (TTS): Converts the response into voice.
 Speaker Output: The speaker delivers the response to the user.
+
 <img width="554" height="160" alt="image" src="https://github.com/user-attachments/assets/45f10e7f-2d77-474d-a8a9-9120f6dc9591" />
 <img width="517" height="194" alt="image" src="https://github.com/user-attachments/assets/fe55dda6-f402-4aca-9b48-d87a79e592e9" />
 <img width="437" height="389" alt="image" src="https://github.com/user-attachments/assets/319118b5-1fab-4466-877b-93405362c718" />
